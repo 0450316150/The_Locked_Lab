@@ -9,7 +9,7 @@
 </head>
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play The Locked Lab.</tw-noscript></noscript></tw-story>
-<tw-storydata name="The Locked Lab" startnode="1" creator="Twine" creator-version="2.11.1" format="Harlowe" format-version="3.3.9" ifid="D674C58C-DEFA-4F70-B7A2-27742230C950" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Start" tags="" position="600,80" size="100,100">
+<tw-storydata name="The Locked Lab" startnode="1" creator="Twine" creator-version="2.12.0" format="Harlowe" format-version="3.3.9" ifid="D674C58C-DEFA-4F70-B7A2-27742230C950" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css"></style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-passagedata pid="1" name="Start" tags="" position="600,80" size="100,100">
 (set: $score to 0)
 
 🔬 THE LOCKED LAB
@@ -47,7 +47,7 @@ The first door has a hand scanner. ARIA explains:
 
 &quot;This scanner checks ONE thing — whether your handprint
 is in my database. If recognised, the gate opens.
-There is no ELSE here — if not recognised, nothing happens.&quot;
+There isn&#39;t any ELSE structure here — if not recognised, nothing happens.&quot;
 
 You place your hand on the scanner. It flashes blue.
 Status: HANDPRINT RECOGNISED
@@ -78,15 +78,15 @@ The scanner beeps twice. The gate slides open.
 ARIA: &quot;Correct. The condition was TRUE — the handprint
 IS recognised — so the THEN branch runs and unlocks the gate.
 
-Notice there is NO ELSE here. Not every IF needs an ELSE.
-Sometimes you only act when something IS true.
+Notice there isn&#39;t any ELSE structure here. Not every IF needs an ELSE.
+Sometimes you only act when something is true.
 Nothing happens if it is false.&quot;
 
 The logic:
 
 IF handprint recognised = TRUE THEN
    unlock gate — this ran because condition was TRUE
-No ELSE — nothing happens if not recognised
+not any ELSE structure — nothing happens if not recognised
 
 ---
 
@@ -100,13 +100,13 @@ Score: (print: $score) / 5
 The gate locks even tighter. That is the opposite of helpful.
 
 ARIA: &quot;The THEN branch runs when the condition is TRUE.
-If the handprint IS recognised, locking the gate permanently
-makes no sense. Think — what should a security system DO
+If the handprint is recognised, locking the gate permanently
+makes no sense. Think — what should a security system do
 when it successfully recognises someone?&quot;
 
 HINT: The THEN branch should perform a logical action
 for when the condition is TRUE. What action makes sense
-when someone IS recognised?
+when someone is recognised?
 
 ---
 
@@ -151,7 +151,7 @@ You check the sensor panel:
 TEMPERATURE: 42 degrees — DANGER HIGH
 
 ARIA: &quot;42 degrees is above 30. Which algorithm is correct
-for THIS reading?&quot;
+for this reading?&quot;
 
 ---
 
@@ -174,7 +174,7 @@ Score: (print: $score) / 5
 Blue coolant mist hisses into the vault.
 Temperature drops. The vault door clicks open.
 
-ARIA: &quot;Correct. 42 degrees IS greater than 30, so the IF
+ARIA: &quot;Correct. 42 degrees is greater than 30, so the IF
 condition is TRUE — the THEN branch fires: inject cooling agent.
 The ELSE branch is completely skipped.
 Exactly ONE branch always runs — never both.&quot;
@@ -200,7 +200,7 @@ Temperature spikes to 61 degrees.
 
 ARIA: &quot;The heating agent belongs in the ELSE branch —
 for when temperature is LOW.
-Right now temperature IS high — 42 above 30 is TRUE.
+Right now temperature is high — 42 above 30 is TRUE.
 The THEN branch handles the high temperature case.
 What do you do when something is already too hot?&quot;
 
@@ -222,8 +222,8 @@ Score: (print: $score) / 5
 A violent reaction tears through the vault.
 Both agents react catastrophically with each other.
 
-ARIA: &quot;A conditional branch performs exactly ONE action.
-IF THEN ELSE exists to choose the RIGHT action — not run
+ARIA: &quot;A conditional branch performs exactly one action.
+IF THEN ELSE exists to choose the right action — not run
 everything at once. If you injected both every time,
 you would not need a conditional at all.&quot;
 
@@ -296,7 +296,7 @@ The logic:
 
 IF power online = TRUE THEN — TRUE so enter
    IF cooling fans = TRUE THEN — TRUE so enter
-      unlock server room — THIS ran
+      unlock server room — This ran
    ELSE
       trigger overheat alarm — skipped
 ELSE
@@ -314,16 +314,16 @@ Score: (print: $score) / 5
 Everything goes dark. Emergency lights flicker on.
 
 ARIA: &quot;The outer ELSE only runs when power online is FALSE.
-But power IS online — TRUE — so we enter the outer THEN,
+But power is online — TRUE — so we enter the outer THEN,
 not the outer ELSE. From there, the inner IF is checked.
 Trace the path from the OUTERMOST IF first.&quot;
 
 HINT:
-IF power online = TRUE THEN — power IS online, enter here
+IF power online = TRUE THEN — power is online, enter here
    IF cooling fans = TRUE THEN
-      what runs when fans ARE operational?
+      what runs when fans are operational?
 ELSE
-   shutdown all systems — only if power is OFFLINE
+   shutdown all systems — only if power is offline
 
 ---
 
@@ -337,13 +337,13 @@ Score: (print: $score) / 5
 Sprinklers activate unnecessarily. The servers get drenched.
 
 ARIA: &quot;The inner ELSE only runs when cooling fans is FALSE.
-But the fans ARE operational — TRUE — so the inner THEN
+But the fans are operational — TRUE — so the inner THEN
 runs, not the inner ELSE.
 Both conditions are TRUE — trace all the way through.&quot;
 
 HINT:
 IF cooling fans = TRUE THEN
-   fans ARE on, so inner THEN runs not ELSE
+   fans are on, so inner THEN runs not ELSE
 ELSE
    trigger overheat alarm — only if fans are FALSE
 
